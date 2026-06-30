@@ -40,7 +40,7 @@
     }
 
     header {
-      margin-bottom: 80px;
+      margin-bottom: 56px;
       animation: fadeInUp 1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       opacity: 0;
       transform: translateY(20px);
@@ -55,12 +55,36 @@
       color: var(--text);
     }
 
-    .tagline {
+    .role {
+      font-family: 'Source Sans 3', sans-serif;
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .interests {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 1.35rem;
+      font-size: 1.25rem;
       font-weight: 400;
       color: var(--text-muted);
       font-style: italic;
+      margin-bottom: 28px;
+    }
+
+    .about {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      max-width: 640px;
+      line-height: 1.8;
+      margin-bottom: 72px;
+      animation: fadeInUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    .about p {
+      margin-bottom: 16px;
     }
 
     .section-title {
@@ -185,8 +209,18 @@
   <main class="container">
     <header>
       <h1>Hulk Zhang</h1>
-      <p class="tagline">Researcher in Computer Vision and Multimodal AI</p>
+      <p class="role">Algorithm Researcher at X Square Robot</p>
+      <p class="interests">Multimodal Large Models · Embodied AI · World Models · Data-Centric Robot Learning</p>
     </header>
+
+    <section class="about">
+      <p>
+        I am an algorithm researcher at X Square Robot, where I work on building large multimodal and embodied intelligence models for general-purpose robotics. My research focuses on multimodal large models, embodied AI, world models, and data-centric algorithms that enable robots to perceive, reason, and act in complex physical environments.
+      </p>
+      <p>
+        I received my M.S. in Computer Science and Technology from Ningxia University (2023–2026) and my B.S. in Software Engineering (Finance) from Jiangxi University of Science and Technology (2018–2022).
+      </p>
+    </section>
 
     <h2 class="section-title">Selected Publications</h2>
 
@@ -197,7 +231,7 @@
             Ivy-Fake: A Unified Explainable Framework and Benchmark for Image and Video AIGC Detection
           </a>
         </h3>
-        <span class="venue">CVPR 2026</span>
+        <span class="venue">ICMR 2026</span>
         <p class="authors">
           Changjiang Jiang, Wenhui Dong, <span class="self">Zhonghao Zhang</span>, Fengchang Yu, Wei Peng, Xinbin Yuan, Yifei Bi, Ming Zhao, Zian Zhou, Chenyang Si, Caifeng Shan
         </p>
